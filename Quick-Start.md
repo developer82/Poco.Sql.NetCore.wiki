@@ -17,5 +17,5 @@ The following are examples of generating all CRUD statements:
 
 For more information read about:
 
-* [Configuration](https://github.com/developer82/Poco.Sql/wiki/Configuration)
-* [Object Mapping](https://github.com/developer82/Poco.Sql/wiki/Object-Mapping)
+* [Configuration](https://github.com/developer82/Poco.Sql.NetCore/wiki/Configuration)
+* [Object Mapping](https://github.com/developer82/Poco.Sql.NetCore/wiki/Object-Mapping)
