@@ -22,7 +22,7 @@ To create a mapping object, create a new class that inherits from `Poco.Sql.Poco
 
 ##### Table Name
 
-By default, Poco.Sql will use your object class name as the table name (you can set the `PluralizeTableNames` option when configuring Poco.Sql. [See 'Configuration' wiki for more information](https://github.com/developer82/Poco.Sql/wiki/Configuration)).
+By default, Poco.Sql will use your object class name as the table name (you can set the `PluralizeTableNames` option when configuring Poco.Sql. [See 'Configuration' wiki for more information](https://github.com/developer82/Poco.Sql.NetCore/wiki/Configuration)).
 
 To set the table name use the `ToTable` method:
 
