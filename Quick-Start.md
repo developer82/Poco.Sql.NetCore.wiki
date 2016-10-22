@@ -1,10 +1,10 @@
 The main purpose of Poco.Sql is to help you generate your SQL statements easily and in an automated fashion and match your app business model. Poco.Sql has an extention method to help you turn your object to SQL.
 
-To start generating SQL statements from plain objects, first include the `Poco.Sql.Extensions` namespace:
+To start generating SQL statements from plain objects, first include the `Poco.Sql.NetCore.Extensions` namespace:
 
-    using Poco.Sql.Extensions;
+    using Poco.Sql.NetCore.Extensions;
 
-After including the Extensions namespace you can access the `PocoSql()` method from any object, which will return an instance of the [`QueryBuilder`](https://github.com/developer82/Poco.Sql/blob/master/poco.sql/QueryBuilder.cs) class:
+After including the Extensions namespace you can access the `PocoSql()` method from any object, which will return an instance of the [`QueryBuilder`](https://github.com/developer82/Poco.Sql.NetCore/blob/master/poco.sql/QueryBuilder.cs) class:
 
     myObject.PocoSql()
 
