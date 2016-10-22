@@ -1,5 +1,5 @@
 A common task with Micro-ORMs is passing an anonymous object with the values needed for executing the SQL statement.
-To save the time and lines of code in writing these objects, Poco.Sql has an helper class that knows how to create an object that's combined of your domain objects, and is specific to SQL statement.
+To save the time and lines of code in writing these objects, Poco.Sql.NetCore has an helper class that knows how to create an object that's combined of your domain objects, and is specific to SQL statement.
 
 A normal execution of an SQL statement might look something like this:
 
